@@ -18,12 +18,8 @@ export default [
       'vue/max-attributes-per-line': [
         'warn',
         {
-          singleline: {
-            max: 4,
-          },
-          multiline: {
-            max: 1,
-          },
+          singleline: 4,
+          multiline: 1,
         },
       ],
     },
