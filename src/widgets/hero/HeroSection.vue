@@ -15,7 +15,7 @@
       <p class="mx-auto mt-8 max-w-2xl text-2xl leading-relaxed text-stone-700">
         История маленькой жизни
         <br />
-        в огромном мире.
+        в таком огромном мире.
       </p>
 
       <p class="mx-auto mt-10 max-w-xl text-lg leading-8 text-stone-500">
